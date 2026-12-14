@@ -1,15 +1,7 @@
 import HeroBand from '../components/HeroBand'
 import LogoMarquee from '../components/LogoMarquee'
-import SectionNav from '../components/SectionNav'
 import { CERTIFICATIONS } from '../data/site'
 import { COMPETENCIES, JOBS, TOOLS } from '../data/resume'
-
-const SECTIONS = [
-  { id: 'tools', label: 'Tools & Skills' },
-  { id: 'competencies', label: 'Core Competencies' },
-  { id: 'experience', label: 'Work Experience' },
-  { id: 'education', label: 'Education' },
-]
 
 export default function Resume() {
   return (
@@ -29,12 +21,10 @@ export default function Resume() {
         </p>
       </HeroBand>
 
-      <SectionNav links={SECTIONS} />
-
       <section className="section" style={{ paddingTop: 96 }}>
         <div className="about about--flip">
           <div className="about__text">
-            <h2 id="tools" className="section-title" style={{ fontSize: 36, lineHeight: 1.15, marginBottom: 22 }}>Tools &amp; Skills</h2>
+            <h2 className="section-title" style={{ fontSize: 36, lineHeight: 1.15, marginBottom: 22 }}>Tools &amp; Skills</h2>
             <ul className="cert-list" style={{ listStyle: 'none', padding: 0, gap: 10, marginBottom: 44 }}>
               {CERTIFICATIONS.map((c) => (
                 <li className="cert" key={c.name}>
@@ -51,7 +41,7 @@ export default function Resume() {
                 </li>
               ))}
             </ul>
-            <h2 id="competencies" className="section-title" style={{ margin: '40px 0 22px' }}>Core Competencies</h2>
+            <h2 className="section-title" style={{ margin: '40px 0 22px' }}>Core Competencies</h2>
             <ul className="chip-row" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
               {COMPETENCIES.map((c) => <li className="tag-chip" key={c}>{c}</li>)}
             </ul>
@@ -65,7 +55,7 @@ export default function Resume() {
       <LogoMarquee />
 
       <section className="section" style={{ paddingTop: 96, paddingBottom: 96 }}>
-        <h2 id="experience" className="section-title" style={{ textAlign: 'center', marginBottom: 40 }}>Work Experience</h2>
+        <h2 className="section-title" style={{ textAlign: 'center', marginBottom: 40 }}>Work Experience</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 44 }}>
           {JOBS.map((job) => (
             <article className="job" key={job.role + job.org}>
