@@ -1,0 +1,38 @@
+:root {
+  /* Palette */
+  --color-cream: #F5F1E8;
+  --color-ink: #26291C;
+  --color-rust: #8A6A45;
+  --color-olive: #5C724A;
+  --color-sage: #A3B68A;
+  --color-taupe: #8B856C;
+  --color-tan: #D0B59A;
+  --color-rust-deep: #6B5133;
+  --color-olive-deep: #354A2F;
+  --color-cream-tint: #EDE4D3;
+  --color-card-light: #F0E9DC;
+  --color-card-white: #FFFDF8;
+  /* Page-level ink used for headings, nav and primary buttons */
+  --color-forest: #414522;
+  --color-forest-green: #2D4A31;
+  --color-moss: #6A6D52;
+
+  --bg-page: var(--color-cream);
+  --text-body: var(--color-ink);
+  --text-heading: var(--color-forest);
+  --text-muted: var(--color-moss);
+  --accent: var(--color-rust);
+  --border: var(--color-tan);
+  --border-faint: rgba(208, 181, 154, 0.5);
+
+  /* Type */
+  --font-display: 'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
+  --font-body: 'Tenor Sans', 'Helvetica Neue', sans-serif;
+
+  /* Shape + spacing */
+  --radius-pill: 999px;
+  --radius-card: 22px;
+  --radius-image: 16px;
+  --shell-width: 1280px;
+  --content-width: 1180px;
+}

@@ -1,0 +1,11 @@
+export interface Testimonial { quote: string; name: string; title: string }
+
+export const TESTIMONIALS: Testimonial[] = [
+  { quote: 'I had the pleasure of working with Aspen and was impressed by her curiosity and commitment to growth. Aspen approaches challenges with thoughtfulness and brings a unique perspective that enhances collaboration and problem-solving. She is naturally tech-savvy and quick to adopt new tools, which allows her to contribute efficiently and effectively.', name: 'Ash Watts', title: 'Learning & Development Leader, Cisco' },
+  { quote: 'Aspen spent a couple of months learning the ins and outs of our business and was able to build us a customized system that brought all elements together in an organized place. She is extremely thorough, bright and professional and we feel working with her has elevated our game!', name: 'Lacey Hoff', title: 'Owner & Creative Director, Crush Studio' },
+  { quote: 'Aspen was one of the best hires I made. She had an uncommon ability to get along great and was very much liked by others. She kept well organized and calm in a high pressure deadline driven environment. Aspen made improvements in whatever she touched.', name: 'Joel Springwater', title: 'Operations & Project Management Executive' },
+  { quote: 'Aspen project managed our first annual meeting, a high-stakes and complicated gathering that thanks to her went off without a hitch!', name: 'Ian Rountree', title: 'General Partner, Cantos' },
+  { quote: "Aspen came in as an Airtable consultant for Crush, and truly brought order to our chaos! She completely customized the experience to our specific business needs. I couldn't recommend Aspen enough for business operations management!", name: 'Hollyann Bucci', title: 'Senior Operations Manager' },
+  { quote: "Aspen is highly organized, driven, and intelligent. She's very capable of managing a variety of complex tasks at the same time and completing projects in a time-sensitive manner. I can't recommend her enough.", name: 'Benjamin Grant White', title: 'Professor, Researcher, and Author' },
+  { quote: "Aspen has excellent project management skills, coupled with her creative thinking and ability to improve performance through technology means she's a clear upgrade to any team.", name: 'Shelton Hollers', title: 'CHRO & Human Capital Leadership Insights' },
+]
