@@ -82,13 +82,14 @@ export const TOOLS: { name: string; icon?: string }[] = [
 ]
 
 export const COMPETENCIES = [
+  // Ordered so the chips pack onto as few lines as possible in the Resume page's column.
   'Change & Risk Management',
-  'Agile & Waterfall Project Management',
   'Stakeholder Engagement',
-  'Program Lifecycle Management',
+  'Systems & Workflow Design',
+  'Agile & Waterfall Project Management',
   'Creative Program Management',
+  'Program Lifecycle Management',
   'Cross-Functional Coordination',
   'Strategic Planning & Execution',
   'Vendor & Partner Management',
-  'Systems & Workflow Design',
 ]

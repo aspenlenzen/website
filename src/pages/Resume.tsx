@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import HeroBand from '../components/HeroBand'
 import LogoMarquee from '../components/LogoMarquee'
 import { CERTIFICATIONS } from '../data/site'
@@ -5,7 +6,7 @@ import { COMPETENCIES, JOBS, TOOLS } from '../data/resume'
 
 export default function Resume() {
   return (
-    <main>
+    <main style={{ '--content-width': '1320px' } as CSSProperties}>
       <HeroBand
         eyebrow="My"
         title="Résumé"
