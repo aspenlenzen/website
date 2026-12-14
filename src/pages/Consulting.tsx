@@ -54,16 +54,16 @@ function Testimonials() {
     return (
       <figure
         key={i}
-        className="testi"
+        className={`testi${s.big ? ' testi--big' : ''}`}
         style={{
-          background: s.bg, margin: 0,
-          flex: i === 0 ? '1.6 1 0' : i === 1 ? '1 1 0' : undefined,
+          background: s.bg, color: s.text,
           transform: `perspective(1200px) rotateY(${turns[i] * 180}deg)`,
         }}
       >
         <div className="testi__face" style={{ transform: flipped[i] ? 'rotateY(180deg)' : 'none' }}>
-          <blockquote className="testi__quote" style={{ margin: 0, color: s.text, fontSize: s.big ? 16 : 14 }}>{t.quote}</blockquote>
-          <figcaption>
+          <span className="testi__mark" aria-hidden="true">&ldquo;</span>
+          <blockquote className="testi__quote">{t.quote}</blockquote>
+          <figcaption className="testi__by">
             <div className="testi__name" style={{ color: s.name }}>{t.name}</div>
             <div className="testi__title" style={{ color: s.sub }}>{t.title}</div>
           </figcaption>
@@ -73,7 +73,7 @@ function Testimonials() {
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 24, marginBottom: 32 }}>
+    <div className="testi-wrap">
       <div className="testi-row">{card(0)}{card(1)}</div>
       <div className="testi-grid">{card(2)}{card(3)}{card(4)}</div>
     </div>
