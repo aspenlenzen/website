@@ -13,7 +13,7 @@ export const NAV = [
 ]
 
 export const LOGOS: { src: string; alt: string; invert?: boolean }[] = [
-  { src: '/assets/logos/charter-spectrum.png', alt: 'Charter Spectrum' },
+  { src: '/assets/logos/charter-spectrum.png', alt: 'Spectrum (Charter Communications)' },
   { src: '/assets/logos/cisco.png', alt: 'Cisco' },
   { src: '/assets/logos/coleman.webp', alt: 'Visasq Coleman' },
   { src: '/assets/logos/richmond-events.png', alt: 'Richmond Events' },

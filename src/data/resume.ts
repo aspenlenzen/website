@@ -1,7 +1,7 @@
 export interface Job { role: string; org: string; dates: string; bullets: string[] }
 
 export const JOBS: Job[] = [
-  { role: 'Program Manager, Customer Experience', org: 'Charter Communications', dates: 'September 2026 — Present', bullets: [
+  { role: 'Program Manager, Customer Experience', org: 'Spectrum (Charter Communications)', dates: 'September 2026 — Present', bullets: [
     'Lead the end to end transformation of Spectrum’s communications across the full onboarding journey, overseeing the transition from traditional SMS to interactive, personalized RCS Rich experiences.',
     'Oversee 18+ independent projects and have transformed 35+ separate comms into both English and Spanish RCS.',
     'Translate onboarding journeys into a sequenced portfolio of RCS use cases spanning order confirmation, shipment tracking, installation, activation, billing, promotional terms, reminders, and agreement completion.',
