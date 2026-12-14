@@ -1,7 +1,15 @@
 import HeroBand from '../components/HeroBand'
 import LogoMarquee from '../components/LogoMarquee'
+import SectionNav from '../components/SectionNav'
 import { CERTIFICATIONS } from '../data/site'
 import { COMPETENCIES, JOBS, TOOLS } from '../data/resume'
+
+const SECTIONS = [
+  { id: 'tools', label: 'Tools & Skills' },
+  { id: 'competencies', label: 'Core Competencies' },
+  { id: 'experience', label: 'Work Experience' },
+  { id: 'education', label: 'Education' },
+]
 
 export default function Resume() {
   return (
@@ -13,23 +21,20 @@ export default function Resume() {
         photo="/assets/photo_one_world_trade.jpg"
         photoAlt="One World Trade Center"
         photoPosition="63% 50%"
+        rightMaxWidth={480}
       >
-        <h2 className="hero__heading">Education</h2>
-        <div style={{ fontSize: 15, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--color-forest)', marginTop: 10 }}>
-          The King’s College
-        </div>
-        <div style={{ margin: '22px 0 0' }}>
-          <div style={{ fontFamily: 'var(--font-display)', fontSize: 26, lineHeight: 1.25, color: 'var(--accent)' }}>
-            B.S. Religious and Theological Studies
-          </div>
-          <div style={{ fontSize: 15, lineHeight: 1.75, color: 'var(--color-moss)', marginTop: 6 }}>Minors: History &amp; Philosophy</div>
-        </div>
+        <h2 className="hero__heading" style={{ fontSize: 'clamp(32px, 3.6vw, 50px)' }}>Connecting <i>People</i> &amp; Ideas</h2>
+        <p className="hero__copy" style={{ fontSize: 'clamp(17px, 1.5vw, 21px)', lineHeight: 1.7, marginTop: 24 }}>
+          Goal-oriented project manager with experience at Fortune 100s, nonprofits, venture studios, and small businesses.
+        </p>
       </HeroBand>
+
+      <SectionNav links={SECTIONS} />
 
       <section className="section" style={{ paddingTop: 96 }}>
         <div className="about about--flip">
           <div className="about__text">
-            <h2 className="section-title" style={{ fontSize: 36, lineHeight: 1.15, marginBottom: 22 }}>Tools &amp; Skills</h2>
+            <h2 id="tools" className="section-title" style={{ fontSize: 36, lineHeight: 1.15, marginBottom: 22 }}>Tools &amp; Skills</h2>
             <ul className="cert-list" style={{ listStyle: 'none', padding: 0, gap: 10, marginBottom: 44 }}>
               {CERTIFICATIONS.map((c) => (
                 <li className="cert" key={c.name}>
@@ -46,7 +51,7 @@ export default function Resume() {
                 </li>
               ))}
             </ul>
-            <h2 className="section-title" style={{ margin: '40px 0 22px' }}>Core Competencies</h2>
+            <h2 id="competencies" className="section-title" style={{ margin: '40px 0 22px' }}>Core Competencies</h2>
             <ul className="chip-row" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
               {COMPETENCIES.map((c) => <li className="tag-chip" key={c}>{c}</li>)}
             </ul>
@@ -60,7 +65,7 @@ export default function Resume() {
       <LogoMarquee />
 
       <section className="section" style={{ paddingTop: 96, paddingBottom: 96 }}>
-        <h2 className="section-title" style={{ textAlign: 'center', marginBottom: 40 }}>Work Experience</h2>
+        <h2 id="experience" className="section-title" style={{ textAlign: 'center', marginBottom: 40 }}>Work Experience</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 44 }}>
           {JOBS.map((job) => (
             <article className="job" key={job.role + job.org}>
@@ -79,6 +84,17 @@ export default function Resume() {
             </article>
           ))}
         </div>
+      </section>
+
+      <section className="section" style={{ paddingTop: 24, paddingBottom: 128, textAlign: 'center' }}>
+        <h2 className="section-title" style={{ fontSize: 52, marginBottom: 40 }}>Education</h2>
+        <div style={{ fontSize: 20, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--color-forest)' }}>
+          The King’s College
+        </div>
+        <div style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(26px, 4vw, 40px)', lineHeight: 1.25, color: 'var(--accent)', marginTop: 24 }}>
+          B.S. Religious and Theological Studies
+        </div>
+        <div style={{ fontSize: 19, lineHeight: 1.75, color: 'var(--color-moss)', marginTop: 10 }}>Minors: History &amp; Philosophy</div>
       </section>
     </main>
   )

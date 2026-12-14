@@ -14,12 +14,14 @@ interface Props {
   photoPosition?: string
   photoZoom?: number
   photoFallback?: string
+  /** Optional wider max-width for the right-hand text column (desktop only). */
+  rightMaxWidth?: number
   children: ReactNode
 }
 
 export default function HeroBand({
   eyebrow, title, titleScale, titleColor, subname, photo, photoAlt = '',
-  photoPosition = '50% 50%', photoZoom = 1, photoFallback, children,
+  photoPosition = '50% 50%', photoZoom = 1, photoFallback, rightMaxWidth, children,
 }: Props) {
   const titleRef = useRef<HTMLHeadingElement>(null)
   const subRef = useRef<HTMLDivElement>(null)
@@ -72,7 +74,7 @@ export default function HeroBand({
               style={{ objectPosition: photoPosition, transform: photoZoom !== 1 ? `scale(${photoZoom})` : undefined }}
             />
           </div>
-          <div className="hero__right">{children}</div>
+          <div className="hero__right" style={rightMaxWidth ? ({ '--hero-right-max': `${rightMaxWidth}px` } as CSSProperties) : undefined}>{children}</div>
         </div>
       </div>
     </header>
