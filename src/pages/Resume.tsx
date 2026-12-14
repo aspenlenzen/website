@@ -53,9 +53,9 @@ export default function Resume() {
         </div>
       </section>
 
-      <LogoMarquee />
+      <LogoMarquee tight />
 
-      <section className="section" style={{ paddingTop: 96, paddingBottom: 96 }}>
+      <section className="section" style={{ paddingTop: 48, paddingBottom: 96 }}>
         <h2 className="section-title" style={{ textAlign: 'center', marginBottom: 40 }}>Work Experience</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 44 }}>
           {JOBS.map((job) => (

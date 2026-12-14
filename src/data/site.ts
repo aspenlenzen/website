@@ -12,14 +12,15 @@ export const NAV = [
   { to: '/consulting', label: 'Consulting', end: false },
 ]
 
-export const LOGOS = [
-  { src: '/assets/logos/cisco.png', alt: 'Cisco' },
+export const LOGOS: { src: string; alt: string; invert?: boolean }[] = [
   { src: '/assets/logos/charter-spectrum.png', alt: 'Charter Spectrum' },
-  { src: '/assets/logos/avail.webp', alt: 'Avail' },
-  { src: '/assets/logos/richmond-events.png', alt: 'Richmond Events' },
+  { src: '/assets/logos/cisco.png', alt: 'Cisco' },
   { src: '/assets/logos/coleman.webp', alt: 'Visasq Coleman' },
-  { src: '/assets/logos/create.png', alt: 'Create' },
+  { src: '/assets/logos/richmond-events.png', alt: 'Richmond Events' },
+  { src: '/assets/logos/kings-college.webp', alt: "The King's College, New York City", invert: true },
   { src: '/assets/logos/stamford-partnership.png', alt: 'Stamford Partnership' },
+  { src: '/assets/logos/avail.webp', alt: 'Avail' },
+  { src: '/assets/logos/create.png', alt: 'Create' },
   { src: '/assets/logos/cantos-dark.png', alt: 'Cantos Ventures' },
   { src: '/assets/logos/atlas.webp', alt: 'Eve Atlas' },
   { src: '/assets/logos/boom-capital.png', alt: 'Boom Capital Ventures' },
